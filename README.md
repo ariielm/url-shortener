@@ -18,18 +18,22 @@ A minimal URL shortener service with analytics, built during an AI-coding interv
 ## Setup & Run
 
 ```bash
-# Build and run
-go mod download
-make run
-
-# Run tests
+# Run tests (one command)
 make test
 
-# Dev mode (live-reload with air, if installed)
+# Start the server (one command)
+make run
+
+# Dev mode with live-reload (if air installed)
 make dev
 ```
 
-Server listens on `http://localhost:8080` by default.
+Server listens on `http://localhost:8080` by default. Database is stored in `./urls.db`.
+
+**Environment variables** (all optional):
+- `PORT` — server port (default: 8080)
+- `BASE_URL` — base URL for short links (default: http://localhost:8080)
+- `DB_PATH` — path to SQLite database (default: ./urls.db)
 
 ## Endpoints
 
